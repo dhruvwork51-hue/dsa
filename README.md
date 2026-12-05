@@ -40,6 +40,7 @@ solved dsa questions
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/dhruvwork51-hue/dsa/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/dhruvwork51-hue/dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dhruvwork51-hue/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dhruvwork51-hue/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/dhruvwork51-hue/dsa/tree/master/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/dhruvwork51-hue/dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -65,6 +66,7 @@ solved dsa questions
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/dhruvwork51-hue/dsa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/dhruvwork51-hue/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dhruvwork51-hue/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -344,6 +346,7 @@ solved dsa questions
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/dhruvwork51-hue/dsa/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/dhruvwork51-hue/dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/dhruvwork51-hue/dsa/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dhruvwork51-hue/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/dhruvwork51-hue/dsa/tree/master/3838-weighted-word-mapping) |
 ## Ordered Set
