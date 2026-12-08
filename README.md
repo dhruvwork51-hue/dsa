@@ -115,6 +115,7 @@ solved dsa questions
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/dhruvwork51-hue/dsa/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvwork51-hue/dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [2126-destroying-asteroids](https://github.com/dhruvwork51-hue/dsa/tree/master/2126-destroying-asteroids) |
+| [2256-minimum-average-difference](https://github.com/dhruvwork51-hue/dsa/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/dhruvwork51-hue/dsa/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/dhruvwork51-hue/dsa/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/dhruvwork51-hue/dsa/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -377,6 +378,7 @@ solved dsa questions
 | [1352-product-of-the-last-k-numbers](https://github.com/dhruvwork51-hue/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1732-find-the-highest-altitude](https://github.com/dhruvwork51-hue/dsa/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/dhruvwork51-hue/dsa/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/dhruvwork51-hue/dsa/tree/master/3364-minimum-positive-sum-subarray) |
 ## Design
 |  |
