@@ -115,6 +115,7 @@ solved dsa questions
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/dhruvwork51-hue/dsa/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/dhruvwork51-hue/dsa/tree/master/1882-process-tasks-using-servers) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/dhruvwork51-hue/dsa/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/dhruvwork51-hue/dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvwork51-hue/dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [2126-destroying-asteroids](https://github.com/dhruvwork51-hue/dsa/tree/master/2126-destroying-asteroids) |
 | [2256-minimum-average-difference](https://github.com/dhruvwork51-hue/dsa/tree/master/2256-minimum-average-difference) |
@@ -239,6 +240,7 @@ solved dsa questions
 | [1352-product-of-the-last-k-numbers](https://github.com/dhruvwork51-hue/dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/dhruvwork51-hue/dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/dhruvwork51-hue/dsa/tree/master/2409-count-days-spent-together) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3360-stone-removal-game](https://github.com/dhruvwork51-hue/dsa/tree/master/3360-stone-removal-game) |
@@ -400,6 +402,7 @@ solved dsa questions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/dhruvwork51-hue/dsa/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/dhruvwork51-hue/dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/dhruvwork51-hue/dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Least Common Multiple
 |  |
@@ -409,10 +412,12 @@ solved dsa questions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/dhruvwork51-hue/dsa/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/dhruvwork51-hue/dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/dhruvwork51-hue/dsa/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/dhruvwork51-hue/dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
