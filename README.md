@@ -61,6 +61,7 @@ solved dsa questions
 | ------- |
 | [0020-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/dhruvwork51-hue/dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/1096-brace-expansion-ii) |
@@ -102,6 +103,7 @@ solved dsa questions
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/dhruvwork51-hue/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvwork51-hue/dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -169,6 +171,7 @@ solved dsa questions
 | ------- |
 | [0022-generate-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhruvwork51-hue/dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -319,6 +322,7 @@ solved dsa questions
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [0142-linked-list-cycle-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dhruvwork51-hue/dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/dhruvwork51-hue/dsa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -384,6 +388,7 @@ solved dsa questions
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/dhruvwork51-hue/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
