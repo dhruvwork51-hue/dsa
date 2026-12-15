@@ -25,6 +25,7 @@ solved dsa questions
 | [0020-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
+| [0065-valid-number](https://github.com/dhruvwork51-hue/dsa/tree/master/0065-valid-number) |
 | [0301-remove-invalid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0301-remove-invalid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/dhruvwork51-hue/dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/1021-remove-outermost-parentheses) |
