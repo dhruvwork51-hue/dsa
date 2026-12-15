@@ -172,6 +172,7 @@ solved dsa questions
 | [0022-generate-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/dhruvwork51-hue/dsa/tree/master/0062-unique-paths) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhruvwork51-hue/dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -243,6 +244,7 @@ solved dsa questions
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/dhruvwork51-hue/dsa/tree/master/0062-unique-paths) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/dhruvwork51-hue/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/dhruvwork51-hue/dsa/tree/master/1201-ugly-number-iii) |
@@ -304,6 +306,7 @@ solved dsa questions
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/dhruvwork51-hue/dsa/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/dhruvwork51-hue/dsa/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
