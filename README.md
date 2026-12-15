@@ -79,6 +79,7 @@ solved dsa questions
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dhruvwork51-hue/dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/dhruvwork51-hue/dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/dhruvwork51-hue/dsa/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/dhruvwork51-hue/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/dhruvwork51-hue/dsa/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/dhruvwork51-hue/dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Sorting
@@ -117,6 +118,7 @@ solved dsa questions
 | [1882-process-tasks-using-servers](https://github.com/dhruvwork51-hue/dsa/tree/master/1882-process-tasks-using-servers) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/dhruvwork51-hue/dsa/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/dhruvwork51-hue/dsa/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/dhruvwork51-hue/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/dhruvwork51-hue/dsa/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvwork51-hue/dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [2126-destroying-asteroids](https://github.com/dhruvwork51-hue/dsa/tree/master/2126-destroying-asteroids) |
@@ -183,6 +185,7 @@ solved dsa questions
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/dhruvwork51-hue/dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/dhruvwork51-hue/dsa/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/dhruvwork51-hue/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/dhruvwork51-hue/dsa/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/dhruvwork51-hue/dsa/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/dhruvwork51-hue/dsa/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -332,6 +335,7 @@ solved dsa questions
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dhruvwork51-hue/dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/dhruvwork51-hue/dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/dhruvwork51-hue/dsa/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/dhruvwork51-hue/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvwork51-hue/dsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dhruvwork51-hue/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/dhruvwork51-hue/dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
