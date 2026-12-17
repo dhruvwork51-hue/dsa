@@ -151,6 +151,7 @@ solved dsa questions
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvwork51-hue/dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3838-weighted-word-mapping](https://github.com/dhruvwork51-hue/dsa/tree/master/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/dhruvwork51-hue/dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/dhruvwork51-hue/dsa/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/dhruvwork51-hue/dsa/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/dhruvwork51-hue/dsa/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/dhruvwork51-hue/dsa/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -235,6 +236,7 @@ solved dsa questions
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/dhruvwork51-hue/dsa/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/dhruvwork51-hue/dsa/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/dhruvwork51-hue/dsa/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Bit Manipulation
 |  |
 | ------- |
