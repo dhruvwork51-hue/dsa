@@ -145,6 +145,7 @@ solved dsa questions
 | [3411-maximum-subarray-with-equal-products](https://github.com/dhruvwork51-hue/dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/dhruvwork51-hue/dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/dhruvwork51-hue/dsa/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/dhruvwork51-hue/dsa/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/dhruvwork51-hue/dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/dhruvwork51-hue/dsa/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -243,6 +244,7 @@ solved dsa questions
 |  |
 | ------- |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dhruvwork51-hue/dsa/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/dhruvwork51-hue/dsa/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/dhruvwork51-hue/dsa/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/dhruvwork51-hue/dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/dhruvwork51-hue/dsa/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -263,6 +265,7 @@ solved dsa questions
 | [3360-stone-removal-game](https://github.com/dhruvwork51-hue/dsa/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/dhruvwork51-hue/dsa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/dhruvwork51-hue/dsa/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/dhruvwork51-hue/dsa/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/dhruvwork51-hue/dsa/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvwork51-hue/dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/dhruvwork51-hue/dsa/tree/master/3789-minimum-cost-to-acquire-required-items) |
