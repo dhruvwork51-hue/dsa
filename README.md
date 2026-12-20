@@ -26,6 +26,7 @@ solved dsa questions
 | [0022-generate-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
 | [0065-valid-number](https://github.com/dhruvwork51-hue/dsa/tree/master/0065-valid-number) |
+| [0091-decode-ways](https://github.com/dhruvwork51-hue/dsa/tree/master/0091-decode-ways) |
 | [0301-remove-invalid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0301-remove-invalid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/dhruvwork51-hue/dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/1021-remove-outermost-parentheses) |
@@ -179,6 +180,7 @@ solved dsa questions
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/dhruvwork51-hue/dsa/tree/master/0062-unique-paths) |
+| [0091-decode-ways](https://github.com/dhruvwork51-hue/dsa/tree/master/0091-decode-ways) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhruvwork51-hue/dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
