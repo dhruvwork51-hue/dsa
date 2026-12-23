@@ -342,12 +342,14 @@ solved dsa questions
 ## Linked List
 |  |
 | ------- |
+| [0086-partition-list](https://github.com/dhruvwork51-hue/dsa/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/dhruvwork51-hue/dsa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
+| [0086-partition-list](https://github.com/dhruvwork51-hue/dsa/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dhruvwork51-hue/dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/dhruvwork51-hue/dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
