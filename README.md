@@ -115,6 +115,7 @@ solved dsa questions
 | [0040-combination-sum-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [0119-pascals-triangle-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/dhruvwork51-hue/dsa/tree/master/0120-triangle) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/dhruvwork51-hue/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvwork51-hue/dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -191,6 +192,7 @@ solved dsa questions
 | [0062-unique-paths](https://github.com/dhruvwork51-hue/dsa/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/dhruvwork51-hue/dsa/tree/master/0091-decode-ways) |
 | [0119-pascals-triangle-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/dhruvwork51-hue/dsa/tree/master/0120-triangle) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/dhruvwork51-hue/dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dhruvwork51-hue/dsa/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
