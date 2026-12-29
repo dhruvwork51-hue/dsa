@@ -83,6 +83,7 @@ solved dsa questions
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhruvwork51-hue/dsa/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvwork51-hue/dsa/tree/master/1202-smallest-string-with-swaps) |
@@ -316,6 +317,7 @@ solved dsa questions
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhruvwork51-hue/dsa/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/dhruvwork51-hue/dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dhruvwork51-hue/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -348,6 +350,7 @@ solved dsa questions
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhruvwork51-hue/dsa/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/dhruvwork51-hue/dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dhruvwork51-hue/dsa/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
@@ -359,6 +362,7 @@ solved dsa questions
 | ------- |
 | [0086-partition-list](https://github.com/dhruvwork51-hue/dsa/tree/master/0086-partition-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhruvwork51-hue/dsa/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/dhruvwork51-hue/dsa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Two Pointers
@@ -380,6 +384,7 @@ solved dsa questions
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/dhruvwork51-hue/dsa/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/dhruvwork51-hue/dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvwork51-hue/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dhruvwork51-hue/dsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
