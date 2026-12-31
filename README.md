@@ -525,4 +525,8 @@ solved dsa questions
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dhruvwork51-hue/dsa/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/dhruvwork51-hue/dsa/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
