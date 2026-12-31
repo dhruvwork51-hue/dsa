@@ -95,6 +95,7 @@ solved dsa questions
 | [1267-count-servers-that-communicate](https://github.com/dhruvwork51-hue/dsa/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/dhruvwork51-hue/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/dhruvwork51-hue/dsa/tree/master/2812-find-the-safest-path-in-a-grid) |
+| [3310-remove-methods-from-project](https://github.com/dhruvwork51-hue/dsa/tree/master/3310-remove-methods-from-project) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/dhruvwork51-hue/dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Sorting
 |  |
@@ -398,6 +399,7 @@ solved dsa questions
 | [1267-count-servers-that-communicate](https://github.com/dhruvwork51-hue/dsa/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/dhruvwork51-hue/dsa/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvwork51-hue/dsa/tree/master/2097-valid-arrangement-of-pairs) |
+| [3310-remove-methods-from-project](https://github.com/dhruvwork51-hue/dsa/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/dhruvwork51-hue/dsa/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/dhruvwork51-hue/dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/dhruvwork51-hue/dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -408,6 +410,7 @@ solved dsa questions
 | [1791-find-center-of-star-graph](https://github.com/dhruvwork51-hue/dsa/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/dhruvwork51-hue/dsa/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvwork51-hue/dsa/tree/master/2097-valid-arrangement-of-pairs) |
+| [3310-remove-methods-from-project](https://github.com/dhruvwork51-hue/dsa/tree/master/3310-remove-methods-from-project) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dhruvwork51-hue/dsa/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/dhruvwork51-hue/dsa/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
