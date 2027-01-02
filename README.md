@@ -30,6 +30,7 @@ solved dsa questions
 | [0022-generate-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
 | [0065-valid-number](https://github.com/dhruvwork51-hue/dsa/tree/master/0065-valid-number) |
+| [0087-scramble-string](https://github.com/dhruvwork51-hue/dsa/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/dhruvwork51-hue/dsa/tree/master/0091-decode-ways) |
 | [0301-remove-invalid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0301-remove-invalid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/dhruvwork51-hue/dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -201,6 +202,7 @@ solved dsa questions
 | [0032-longest-valid-parentheses](https://github.com/dhruvwork51-hue/dsa/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/dhruvwork51-hue/dsa/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/dhruvwork51-hue/dsa/tree/master/0062-unique-paths) |
+| [0087-scramble-string](https://github.com/dhruvwork51-hue/dsa/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/dhruvwork51-hue/dsa/tree/master/0091-decode-ways) |
 | [0119-pascals-triangle-ii](https://github.com/dhruvwork51-hue/dsa/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/dhruvwork51-hue/dsa/tree/master/0120-triangle) |
